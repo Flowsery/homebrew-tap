@@ -5,23 +5,23 @@ class Flowsery < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Flowsery/flowsery-cli/releases/download/v0.2.0/flowsery_0.2.0_darwin_arm64.tar.gz"
-      sha256 "0e2469bc6fb5e7c7c3dbada025ea39bf9b50741c0917f1d63900238866397aa4"
+      url "https://github.com/Flowsery/flowsery-cli/releases/download/v0.3.0/flowsery_0.3.0_darwin_arm64.tar.gz"
+      sha256 "86fd0117b4c4521fbc654655d2ade344f73c3a80eb9fb221c89f13555202909a"
     end
     on_intel do
-      url "https://github.com/Flowsery/flowsery-cli/releases/download/v0.2.0/flowsery_0.2.0_darwin_x64.tar.gz"
-      sha256 "cdd921e0ddd98732bd412d3da02ac4f4578e1f7880097c80e5c8e6389b9ff246"
+      url "https://github.com/Flowsery/flowsery-cli/releases/download/v0.3.0/flowsery_0.3.0_darwin_x64.tar.gz"
+      sha256 "e0d28774e80cca5ce98cde187038666c8cc03f214cb57813ae50a7c3e78fbf0b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Flowsery/flowsery-cli/releases/download/v0.2.0/flowsery_0.2.0_linux_arm64.tar.gz"
-      sha256 "a4913eeed73433ed63bce0687e818f4e493d12ec77b805cb9e2df877508f015e"
+      url "https://github.com/Flowsery/flowsery-cli/releases/download/v0.3.0/flowsery_0.3.0_linux_arm64.tar.gz"
+      sha256 "4fc4ff1c839f229c9241539a6de84fb15a77d2f31e6b5c93a3416164db43115c"
     end
     on_intel do
-      url "https://github.com/Flowsery/flowsery-cli/releases/download/v0.2.0/flowsery_0.2.0_linux_x64.tar.gz"
-      sha256 "66fb41ce5414496997fed4d1da45dc29d75b8ec9c49a487da1ab1c982210c089"
+      url "https://github.com/Flowsery/flowsery-cli/releases/download/v0.3.0/flowsery_0.3.0_linux_x64.tar.gz"
+      sha256 "fef9b1b77289bb1ea324a2b833f23ba75f10c61fe5990c5aabf7b1e3bf253ed3"
     end
   end
 
